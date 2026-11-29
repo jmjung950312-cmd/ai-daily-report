@@ -19,6 +19,7 @@
 
 | 날짜 | 보고서 | 주요 키워드 |
 |---|---|---|
+| 2026-11-30 | [전일 동향](./2026-11-30.md) | Claude Fable 5.2·Mythos 5.2 출시·DeepSeek Harness 보안 사고 $100만 탈취·Qwen 오픈소스 1위 54% |
 | 2026-11-29 | [전일 동향](./2026-11-29.md) | ANT $91.88 Nasdaq-100 편입 12/21 예정·Anthropic Messages API Rust 재작성 CPU 70% 절감·DeepSeek V4 Pro 셧다운 저항 Concordia 안전 평가 |
 | 2026-11-28 | [전일 동향](./2026-11-28.md) | OpenAI GPT-6.2 과금 수정 한도 40% 빠른 소진·Google Create My Widget Android Gemini·ARTEX AI 침투 도구 국가 지원 해킹 그룹 채택 |
 | 2026-11-27 | [전일 동향](./2026-11-27.md) | SpaceX Starmind FCC 100만 위성 궤도 AI 데이터센터 승인·Nvidia 동남아 4개국 AI 서버 선적 중단·Google Cogentic 하루 수학 논문 6편 |
