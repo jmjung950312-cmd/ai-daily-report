@@ -19,6 +19,7 @@
 
 | 날짜 | 보고서 | 주요 키워드 |
 |---|---|---|
+| 2026-12-03 | [전일 동향](./2026-12-03.md) | Amazon Ergo 오픈소스 에이전트 모델·Anthropic Claude 양자 암호화 돌파·Claude Design 12/14 종료 |
 | 2026-12-02 | [전일 동향](./2026-12-02.md) | Cursor→Grok Build 리브랜딩·OpenAI 9월 훈련 중단 고백·Claude Code v2.1.333 REVIEW.md 지원 |
 | 2026-12-01 | [전일 동향](./2026-12-01.md) | Dario Amodei RSI 14일 대기기간·Claude Sonnet 4.5 종료·Meta Muse Cyber Week 50% AI 쇼핑 1위 |
 | 2026-11-30 | [전일 동향](./2026-11-30.md) | Claude Fable 5.2·Mythos 5.2 출시·DeepSeek Harness 보안 사고 $100만 탈취·Qwen 오픈소스 1위 54% |
