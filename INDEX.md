@@ -19,6 +19,8 @@
 
 | 날짜 | 보고서 | 주요 키워드 |
 |---|---|---|
+| 2026-12-10 | [전일 동향](./2026-12-10.md) | Google Gemini 4 Live 0.39초·OpenAI ChatGPT 폭력 안전장치·Amodei AI 일시정지 발언 |
+| 2026-12-09 | [전일 동향](./2026-12-09.md) | Grok Build 팀 협업·Qwen4-35B-A3B·DeepSeek 오픈소스 중단 가능성 |
 | 2026-12-08 | [전일 동향](./2026-12-08.md) | Claude Code v2.1.337 플러그인 직접 설치·에이전트 상호운용성 컨소시엄·Blue Origin 궤도 AI 데이터센터 |
 | 2026-12-05 | [전일 동향](./2026-12-05.md) | Anthropic Honeytokens 93% 차단·IDC Claude Code 주당 18.7시간 절약·MiniMax M4 Nvidia 없이 실행 |
 | 2026-12-03 | [전일 동향](./2026-12-03.md) | Amazon Ergo 오픈소스 에이전트 모델·Anthropic Claude 양자 암호화 돌파·Claude Design 12/14 종료 |
