@@ -19,6 +19,7 @@
 
 | 날짜 | 보고서 | 주요 키워드 |
 |---|---|---|
+| 2026-12-12 | [전일 동향](./2026-12-12.md) | OpenAI GPT-6.3 Astra 출시·Google Workspace Claude 통합·Anthropic 위험도 등급 상향 |
 | 2026-12-11 | [전일 동향](./2026-12-11.md) | Claude Code v2.1.341·OpenAI GPT-5 API 종료 D-Day·Anthropic 암호화 연구 차단 |
 | 2026-12-10 | [전일 동향](./2026-12-10.md) | Google Gemini 4 Live 0.39초·OpenAI ChatGPT 폭력 안전장치·Amodei AI 일시정지 발언 |
 | 2026-12-09 | [전일 동향](./2026-12-09.md) | Grok Build 팀 협업·Qwen4-35B-A3B·DeepSeek 오픈소스 중단 가능성 |
