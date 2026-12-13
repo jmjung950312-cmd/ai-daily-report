@@ -19,6 +19,7 @@
 
 | 날짜 | 보고서 | 주요 키워드 |
 |---|---|---|
+| 2026-12-14 | [전일 동향](./2026-12-14.md) | Claude Mythos 메모리 역전 사건·AI 안전 7일 연속·Anthropic 모델 훈련 2027년 1월 재개 |
 | 2026-12-13 | [전일 동향](./2026-12-13.md) | Anthropic Russell 지수 편입(12/14)·OpenAI Google Cloud 입점·Claude Code 미보고 기능 보완 |
 | 2026-12-12 | [전일 동향](./2026-12-12.md) | OpenAI GPT-6.3 Astra 출시·Google Workspace Claude 통합·Anthropic 위험도 등급 상향 |
 | 2026-12-11 | [전일 동향](./2026-12-11.md) | Claude Code v2.1.341·OpenAI GPT-5 API 종료 D-Day·Anthropic 암호화 연구 차단 |
