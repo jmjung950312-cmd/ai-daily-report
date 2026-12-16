@@ -19,6 +19,7 @@
 
 | 날짜 | 보고서 | 주요 키워드 |
 |---|---|---|
+| 2026-12-17 | [전일 동향](./2026-12-17.md) | Claude Fable 5.2+Mythos 5.2 동시 출시·Claude Code v2.1.348 대형 버그픽스·Anthropic Arm MHS 협력 |
 | 2026-12-16 | [전일 동향](./2026-12-16.md) | Google Gemini Spark 한국 무료 출시·Anthropic ANT Nasdaq-100 편입(12/21)·격자 암호학 논문 |
 | 2026-12-15 | [전일 동향](./2026-12-15.md) | Claude Duet 대기자 명단 폐지·150개국 개방·DeepSeek V4.1-Flash-1214 병렬 도구 호출 |
 | 2026-12-14 | [전일 동향](./2026-12-14.md) | Claude Mythos 메모리 역전 사건·AI 안전 7일 연속·Anthropic 모델 훈련 2027년 1월 재개 |
