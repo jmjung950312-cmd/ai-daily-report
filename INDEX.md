@@ -19,6 +19,10 @@
 
 | 날짜 | 보고서 | 주요 키워드 |
 |---|---|---|
+| 2026-12-24 | [전일 동향](./2026-12-24.md) | Claude Code v2.1.357 버그패치·GPT-5.6 Sol 은퇴·Grok 4.8 미출시 7일째 |
+| 2026-12-23 | [전일 동향](./2026-12-23.md) | Meta Muse Network AI-to-AI 통신·Gemini Helium 서브에이전트 경량 모델·GPT-Live-1.2 화면공유 |
+| 2026-12-22 | [전일 동향](./2026-12-22.md) | Claude Opus 5.6·Sonnet 5.6·3D Builds 출시·Constitution v2 오픈·OpenAI Voyager |
+| 2026-12-21 | [전일 동향](./2026-12-21.md) | Claude Code v2.1.354 Opus 5.6·Sonnet 5.6 기본탑재·AI 안전 15일 연속·SWE-bench Pro V2 갱신 |
 | 2026-12-20 | [전일 동향](./2026-12-20.md) | Anthropic LLM 사전훈련 연구 차단·AI 안전·거버넌스 13일 연속·OpenAI GPT-5.6 Sol 퇴역 예고 |
 | 2026-12-19 | [전일 동향](./2026-12-19.md) | Claude Code v2.1.352 스택 브랜치 리뷰·MCP 파라미터 레벨 권한 규칙·AI 안전·거버넌스 12일 소화 국면 |
 | 2026-12-18 | [전일 동향](./2026-12-18.md) | Claude Conjectures $100M 지원·Claude Code v2.1.349 회귀 버그 수정·AI 안전·거버넌스 11일 연속 |
