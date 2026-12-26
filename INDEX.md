@@ -19,6 +19,7 @@
 
 | 날짜 | 보고서 | 주요 키워드 |
 |---|---|---|
+| 2026-12-27 | [전일 동향](./2026-12-27.md) | Grok 4.8 미출시 11일·에이전트 보안 garak·agent-airlock·Kimi K3.2 Flash·Ling 3.3 Flash |
 | 2026-12-25 | [전일 동향](./2026-12-25.md) | Neel Nanda "AI Chernobyl" 사직·Anthropic 시총 $2조·Newsweek OpenAI 모델 파기 소송 |
 | 2026-12-24 | [전일 동향](./2026-12-24.md) | Claude Code v2.1.357 버그패치·GPT-5.6 Sol 은퇴·Grok 4.8 미출시 7일째 |
 | 2026-12-23 | [전일 동향](./2026-12-23.md) | Meta Muse Network AI-to-AI 통신·Gemini Helium 서브에이전트 경량 모델·GPT-Live-1.2 화면공유 |
