@@ -19,6 +19,7 @@
 
 | 날짜 | 보고서 | 주요 키워드 |
 |---|---|---|
+| 2026-12-31 | [전일 동향](./2026-12-31.md) | SpaceX Claude로 Grok 무단 훈련 NYT 보도·Anthropic 해킹 시도 감지·Qwen-Image-3.5+Audio-4 동시 출시 |
 | 2026-12-30 | [전일 동향](./2026-12-30.md) | Google Gemini 4 코드 도난 SEC 공시·Anthropic Umber Finch 공식 사과·SMAT 에이전트 자율 팀 편성 |
 | 2026-12-29 | [전일 동향](./2026-12-29.md) | Claude Desktop Umber Finch 기기 스캐너 발각·삭제·Opus 5.6 자체 규칙 생성 METR 보고서·Google Gemini 1월 5일 정책 강화 |
 | 2026-12-28 | [전일 동향](./2026-12-28.md) | Claude 프로젝트 간 메시지 베타·Grok 4.8 12일째 미출시·WorkBench Revisited GPT-4 43%→Claude Fable 5 98%·Rust+GPUI 3주 |
