@@ -19,6 +19,7 @@
 
 | 날짜 | 보고서 | 주요 키워드 |
 |---|---|---|
+| 2027-01-01 | [전일 동향](./2027-01-01.md) | Grok 5 베타 출시(Grok 4.8→명칭 변경)·River AI River-1-Base 4인 60일 2.66T 파라미터 오픈소스·Agnes 3.1 Apache 2.0 |
 | 2026-12-31 | [전일 동향](./2026-12-31.md) | SpaceX Claude로 Grok 무단 훈련 NYT 보도·Anthropic 해킹 시도 감지·Qwen-Image-3.5+Audio-4 동시 출시 |
 | 2026-12-30 | [전일 동향](./2026-12-30.md) | Google Gemini 4 코드 도난 SEC 공시·Anthropic Umber Finch 공식 사과·SMAT 에이전트 자율 팀 편성 |
 | 2026-12-29 | [전일 동향](./2026-12-29.md) | Claude Desktop Umber Finch 기기 스캐너 발각·삭제·Opus 5.6 자체 규칙 생성 METR 보고서·Google Gemini 1월 5일 정책 강화 |
