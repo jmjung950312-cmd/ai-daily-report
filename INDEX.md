@@ -19,6 +19,7 @@
 
 | 날짜 | 보고서 | 주요 키워드 |
 |---|---|---|
+| 2027-01-02 | [전일 동향](./2027-01-02.md) | Gemini Flash API 두 배 인상 발효·Codex Desktop 6개월 git diff 유출 확인·Claude Code advisor 1/5 종료 예고 |
 | 2027-01-01 | [전일 동향](./2027-01-01.md) | Grok 5 베타 출시(Grok 4.8→명칭 변경)·River AI River-1-Base 4인 60일 2.66T 파라미터 오픈소스·Agnes 3.1 Apache 2.0 |
 | 2026-12-31 | [전일 동향](./2026-12-31.md) | SpaceX Claude로 Grok 무단 훈련 NYT 보도·Anthropic 해킹 시도 감지·Qwen-Image-3.5+Audio-4 동시 출시 |
 | 2026-12-30 | [전일 동향](./2026-12-30.md) | Google Gemini 4 코드 도난 SEC 공시·Anthropic Umber Finch 공식 사과·SMAT 에이전트 자율 팀 편성 |
